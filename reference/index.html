@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light"><title>Field Notes — A pocket atlas</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><span class="mark" aria-hidden="true">✳</span> FIELD NOTES <span class="edition">VOL. 01 / 03</span></div>
+      <span class="mast-right">AN ILLUSTRATED ALBUM &nbsp; / &nbsp; 2026</span>
+    </header>
+    <div class="intro"><div><p class="eyebrow">A POCKET ATLAS</p><h1>Take the <em>scenic route.</em></h1></div><p class="intro-copy">Three little journeys, gathered into one album.<br>Unfold a card, then wander to the next place.</p></div>
+    <section class="album" aria-labelledby="album-title">
+      <div class="stage-head"><h2 id="album-title"><span class="dot"></span> THE ALBUM</h2><span id="route-caption" aria-live="polite">01 / 03 — THE COAST</span></div>
+      <div class="stage-wrap" id="stage-wrap">
+        <div class="stage" id="stage" data-mode="desktop" data-route="0" data-progress="0" data-busy="false">
+          <div class="grid" aria-hidden="true"></div><div class="stage-note" aria-hidden="true">OPEN / CLOSE &nbsp; • &nbsp; 03 EDITIONS</div>
+          <div class="card back" id="back" aria-hidden="true"><div class="back-lines"></div></div>
+          <article class="card detail" id="detail" aria-label="Route details">
+            <div class="detail-content" id="detail-content">
+              <div class="detail-top"><span id="detail-location">THE COAST</span><span id="detail-index">01 / 03</span></div>
+              <p class="detail-kicker">A MOMENT TO KEEP</p>
+              <h3 id="detail-title">Saltwater light</h3>
+              <p class="quote" id="detail-subtitle">Walk until the tide turns.</p>
+              <p class="story" id="detail-copy">A narrow path follows the cliffs, past saltgrass and the long blue edge of the sea. Take your time; the horizon can wait.</p>
+              <span class="detail-sign">✳ FIELD NOTES</span>
+            </div>
+          </article>
+          <article class="card cover" id="front" aria-label="Illustrated route card">
+            <div class="cover-top"><span>FIELD NOTES</span><span id="cover-index">01</span></div>
+            <img id="cover-image" alt="Stylized coast with sun, water and cliffs" src="./assets/coast.svg">
+            <div class="cover-footer"><strong id="cover-title">Saltwater light</strong><span id="cover-tag">COAST / 07:15</span></div>
+          </article>
+          <div class="stage-foot" aria-hidden="true">01:00&nbsp; MOTION STUDY <span>DESIGNED TO UNFOLD</span></div>
+        </div>
+      </div>
+      <div class="controlbar">
+        <div class="actions">
+          <button id="toggle" class="primary" type="button" aria-pressed="false">Open album <span aria-hidden="true">↗</span></button>
+          <button id="prev" class="icon" type="button" aria-label="Previous route">←</button>
+          <button id="next" class="icon" type="button" aria-label="Next route">→</button>
+          <div class="pages" role="group" aria-label="Select route">
+            <button type="button" data-route="0" aria-label="Route 1, coast" aria-current="true">01</button>
+            <button type="button" data-route="1" aria-label="Route 2, forest" aria-current="false">02</button>
+            <button type="button" data-route="2" aria-label="Route 3, ridge" aria-current="false">03</button>
+          </div>
+        </div>
+        <div class="scrub"><label for="progress">UNFOLD</label><input id="progress" type="range" min="0" max="100" step="1" value="0"><output id="progress-value" for="progress">0%</output></div>
+      </div>
+      <div class="settings"><label><input id="reduce" type="checkbox"> Reduce motion</label><button id="reset" type="button">Reset album</button><span>← → to change route • Esc to close</span></div>
+    </section>
+    <footer><span>ORIGINAL ILLUSTRATIONS • FICTIONAL ROUTES</span><span>FIELD NOTES / MADE FOR THE IN-BETWEEN</span></footer>
+    <div id="clock" aria-hidden="true"></div>
+  </main>
+</body></html>

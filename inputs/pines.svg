@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Stylized green pine forest with winding trail">
+<defs><pattern id="grain" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".6" fill="#f1eed2" opacity=".25"/><circle cx="9" cy="8" r=".5" fill="#233b32" opacity=".28"/></pattern><g id="pine"><path d="M0 0 64 111 33 111 80 182 47 181 94 244-94 244-47 181-80 182-33 111-64 111Z" fill="currentColor"/><path d="M-8 239h16v47H-8Z" fill="#514b3b"/></g></defs>
+<path fill="#d8d7ac" d="M0 0h680v420H0z"/><circle cx="352" cy="104" r="58" fill="#f5e6b0"/>
+<path d="M0 170Q92 99 213 153T423 148T680 132V420H0Z" fill="#aab58a"/>
+<g color="#809671"><use href="#pine" transform="translate(90 73) scale(.86)"/><use href="#pine" transform="translate(208 85) scale(.75)"/><use href="#pine" transform="translate(520 63) scale(.94)"/><use href="#pine" transform="translate(622 97) scale(.74)"/></g>
+<path d="M0 290Q163 258 292 286T680 259V420H0Z" fill="#7e986f"/>
+<g color="#446a56"><use href="#pine" transform="translate(32 64) scale(1.12)"/><use href="#pine" transform="translate(159 139) scale(.81)"/><use href="#pine" transform="translate(565 117) scale(.92)"/><use href="#pine" transform="translate(666 36) scale(1.24)"/></g>
+<path d="M300 420C392 349 258 322 321 279Q348 259 384 251L388 256Q337 278 340 297C343 333 474 345 417 420Z" fill="#e1c99e"/>
+<path d="M0 384Q109 360 187 392T313 420H0Z" fill="#365b4b"/><path d="M680 338Q573 353 520 385l-35 35h195z" fill="#345b4b"/>
+<path d="M0 0h680v420H0z" fill="url(#grain)"/>
+</svg>

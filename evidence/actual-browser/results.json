@@ -1,0 +1,450 @@
+{
+  "status": "pass",
+  "checks": [
+    "desktop initial page has no horizontal overflow",
+    "desktop scrub control fully inside visible album width",
+    "desktop visible scrub responds to real keyboard input",
+    "desktop frame 0 before capture: correct mode, progress and idle state",
+    "desktop 0 back before capture: within 3 logical px and 0.5 degrees",
+    "desktop 0 front before capture: within 3 logical px and 0.5 degrees",
+    "desktop 0 detail before capture: within 3 logical px and 0.5 degrees",
+    "desktop frame 0 after capture: correct mode, progress and idle state",
+    "desktop 0 back after capture: within 3 logical px and 0.5 degrees",
+    "desktop 0 front after capture: within 3 logical px and 0.5 degrees",
+    "desktop 0 detail after capture: within 3 logical px and 0.5 degrees",
+    "desktop frame 0 remains unchanged during capture",
+    "desktop frame 400 before capture: correct mode, progress and idle state",
+    "desktop 400 back before capture: within 3 logical px and 0.5 degrees",
+    "desktop 400 front before capture: within 3 logical px and 0.5 degrees",
+    "desktop 400 detail before capture: within 3 logical px and 0.5 degrees",
+    "desktop frame 400 after capture: correct mode, progress and idle state",
+    "desktop 400 back after capture: within 3 logical px and 0.5 degrees",
+    "desktop 400 front after capture: within 3 logical px and 0.5 degrees",
+    "desktop 400 detail after capture: within 3 logical px and 0.5 degrees",
+    "desktop frame 400 remains unchanged during capture",
+    "desktop frame 1000 before capture: correct mode, progress and idle state",
+    "desktop 1000 back before capture: within 3 logical px and 0.5 degrees",
+    "desktop 1000 front before capture: within 3 logical px and 0.5 degrees",
+    "desktop 1000 detail before capture: within 3 logical px and 0.5 degrees",
+    "desktop frame 1000 after capture: correct mode, progress and idle state",
+    "desktop 1000 back after capture: within 3 logical px and 0.5 degrees",
+    "desktop 1000 front after capture: within 3 logical px and 0.5 degrees",
+    "desktop 1000 detail after capture: within 3 logical px and 0.5 degrees",
+    "desktop frame 1000 remains unchanged during capture",
+    "desktop three keyframe captures are distinct",
+    "desktop open caption not clipped",
+    "desktop cover image loaded",
+    "desktop enabled motion reaches intermediate position",
+    "desktop reverse motion changes progress",
+    "desktop scrub cancels running animation",
+    "desktop rapid navigation final route correct",
+    "desktop keyboard route and close",
+    "desktop explicit reduced motion reaches same open state",
+    "desktop reset returns route 1 and closed",
+    "desktop no JS uncaught errors",
+    "mobile initial page has no horizontal overflow",
+    "mobile scrub control fully inside visible album width",
+    "mobile visible scrub responds to real keyboard input",
+    "mobile frame 0 before capture: correct mode, progress and idle state",
+    "mobile 0 back before capture: within 3 logical px and 0.5 degrees",
+    "mobile 0 front before capture: within 3 logical px and 0.5 degrees",
+    "mobile 0 detail before capture: within 3 logical px and 0.5 degrees",
+    "mobile frame 0 after capture: correct mode, progress and idle state",
+    "mobile 0 back after capture: within 3 logical px and 0.5 degrees",
+    "mobile 0 front after capture: within 3 logical px and 0.5 degrees",
+    "mobile 0 detail after capture: within 3 logical px and 0.5 degrees",
+    "mobile frame 0 remains unchanged during capture",
+    "mobile frame 400 before capture: correct mode, progress and idle state",
+    "mobile 400 back before capture: within 3 logical px and 0.5 degrees",
+    "mobile 400 front before capture: within 3 logical px and 0.5 degrees",
+    "mobile 400 detail before capture: within 3 logical px and 0.5 degrees",
+    "mobile frame 400 after capture: correct mode, progress and idle state",
+    "mobile 400 back after capture: within 3 logical px and 0.5 degrees",
+    "mobile 400 front after capture: within 3 logical px and 0.5 degrees",
+    "mobile 400 detail after capture: within 3 logical px and 0.5 degrees",
+    "mobile frame 400 remains unchanged during capture",
+    "mobile frame 1000 before capture: correct mode, progress and idle state",
+    "mobile 1000 back before capture: within 3 logical px and 0.5 degrees",
+    "mobile 1000 front before capture: within 3 logical px and 0.5 degrees",
+    "mobile 1000 detail before capture: within 3 logical px and 0.5 degrees",
+    "mobile frame 1000 after capture: correct mode, progress and idle state",
+    "mobile 1000 back after capture: within 3 logical px and 0.5 degrees",
+    "mobile 1000 front after capture: within 3 logical px and 0.5 degrees",
+    "mobile 1000 detail after capture: within 3 logical px and 0.5 degrees",
+    "mobile frame 1000 remains unchanged during capture",
+    "mobile three keyframe captures are distinct",
+    "mobile open caption not clipped",
+    "mobile cover image loaded",
+    "mobile enabled motion reaches intermediate position",
+    "mobile reverse motion changes progress",
+    "mobile scrub cancels running animation",
+    "mobile rapid navigation final route correct",
+    "mobile keyboard route and close",
+    "mobile explicit reduced motion reaches same open state",
+    "mobile reset returns route 1 and closed",
+    "mobile no JS uncaught errors",
+    "system prefers-reduced-motion same open final state"
+  ],
+  "frames": [
+    {
+      "mode": "desktop",
+      "ms": 0,
+      "file": "desktop-0000.png",
+      "sha256": "452e251a8b988f98d55fff3a375e7e9ddacee008ac1b078aa12e0a4b99ff3951",
+      "before": {
+        "mode": "desktop",
+        "progress": 0,
+        "busy": "false",
+        "viewport": [
+          1024,
+          900
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            290,
+            132,
+            -7.999994819856548
+          ],
+          "front": [
+            300,
+            120,
+            -4.000001701562397
+          ],
+          "detail": [
+            314,
+            132,
+            4.000001701562397
+          ]
+        }
+      },
+      "after": {
+        "mode": "desktop",
+        "progress": 0,
+        "busy": "false",
+        "viewport": [
+          1024,
+          900
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            290,
+            132,
+            -7.999994819856548
+          ],
+          "front": [
+            300,
+            120,
+            -4.000001701562397
+          ],
+          "detail": [
+            314,
+            132,
+            4.000001701562397
+          ]
+        }
+      }
+    },
+    {
+      "mode": "desktop",
+      "ms": 400,
+      "file": "desktop-0400.png",
+      "sha256": "3a9fae87acd7ff56cc9c8cbf9b38ee69184915e904981e2b284095ca496a87f3",
+      "before": {
+        "mode": "desktop",
+        "progress": 0.4,
+        "busy": "false",
+        "viewport": [
+          1024,
+          900
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            217.84,
+            127.072,
+            -7.295981746503797
+          ],
+          "front": [
+            226.784,
+            117.184,
+            -3.2959977671567167
+          ],
+          "detail": [
+            382.288,
+            124.96,
+            3.2959977671567167
+          ]
+        }
+      },
+      "after": {
+        "mode": "desktop",
+        "progress": 0.4,
+        "busy": "false",
+        "viewport": [
+          1024,
+          900
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            217.84,
+            127.072,
+            -7.295981746503797
+          ],
+          "front": [
+            226.784,
+            117.184,
+            -3.2959977671567167
+          ],
+          "detail": [
+            382.288,
+            124.96,
+            3.2959977671567167
+          ]
+        }
+      }
+    },
+    {
+      "mode": "desktop",
+      "ms": 1000,
+      "file": "desktop-1000.png",
+      "sha256": "f208c938cf8c8a1af9f254c7c66ecb0ee2cd59124ecdbe410f2e41e84a1b6d1f",
+      "before": {
+        "mode": "desktop",
+        "progress": 1,
+        "busy": "false",
+        "viewport": [
+          1024,
+          900
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            85,
+            118,
+            -5.999972975483472
+          ],
+          "front": [
+            92,
+            112,
+            -1.999999842926156
+          ],
+          "detail": [
+            508,
+            112,
+            1.999999842926156
+          ]
+        }
+      },
+      "after": {
+        "mode": "desktop",
+        "progress": 1,
+        "busy": "false",
+        "viewport": [
+          1024,
+          900
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            85,
+            118,
+            -5.999972975483472
+          ],
+          "front": [
+            92,
+            112,
+            -1.999999842926156
+          ],
+          "detail": [
+            508,
+            112,
+            1.999999842926156
+          ]
+        }
+      }
+    },
+    {
+      "mode": "mobile",
+      "ms": 0,
+      "file": "mobile-0000.png",
+      "sha256": "32e70d7df014aa657a1e88bf9c0ff435a77ad34a93586c2ab64ba470abb98961",
+      "before": {
+        "mode": "mobile",
+        "progress": 0,
+        "busy": "false",
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            22,
+            147,
+            -4.999996052434918
+          ],
+          "front": [
+            30,
+            140,
+            -3.0000011085596214
+          ],
+          "detail": [
+            35,
+            149,
+            3.0000011085596214
+          ]
+        }
+      },
+      "after": {
+        "mode": "mobile",
+        "progress": 0,
+        "busy": "false",
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            22,
+            147,
+            -4.999996052434918
+          ],
+          "front": [
+            30,
+            140,
+            -3.0000011085596214
+          ],
+          "detail": [
+            35,
+            149,
+            3.0000011085596214
+          ]
+        }
+      }
+    },
+    {
+      "mode": "mobile",
+      "ms": 400,
+      "file": "mobile-0400.png",
+      "sha256": "0580846f06cc2812364867ca1045be6e19bdea5d9e73eef0fd07c5e829e621a2",
+      "before": {
+        "mode": "mobile",
+        "progress": 0.4,
+        "busy": "false",
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            23.056,
+            110.392,
+            -4.296000998454929
+          ],
+          "front": [
+            30,
+            103.392,
+            -1.9440013975535482
+          ],
+          "detail": [
+            33.24,
+            190.888,
+            1.9440013975535482
+          ]
+        }
+      },
+      "after": {
+        "mode": "mobile",
+        "progress": 0.4,
+        "busy": "false",
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            23.056,
+            110.392,
+            -4.296000998454929
+          ],
+          "front": [
+            30,
+            103.392,
+            -1.9440013975535482
+          ],
+          "detail": [
+            33.24,
+            190.888,
+            1.9440013975535482
+          ]
+        }
+      }
+    },
+    {
+      "mode": "mobile",
+      "ms": 1000,
+      "file": "mobile-1000.png",
+      "sha256": "c8857d2c97547d7a5e4fa197372327f49674b512531fa29eb6abecfeef496784",
+      "before": {
+        "mode": "mobile",
+        "progress": 1,
+        "busy": "false",
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            25,
+            43,
+            -3.0000011085596214
+          ],
+          "front": [
+            30,
+            36,
+            0
+          ],
+          "detail": [
+            30,
+            268,
+            0
+          ]
+        }
+      },
+      "after": {
+        "mode": "mobile",
+        "progress": 1,
+        "busy": "false",
+        "viewport": [
+          390,
+          844
+        ],
+        "dpr": 1,
+        "transforms": {
+          "back": [
+            25,
+            43,
+            -3.0000011085596214
+          ],
+          "front": [
+            30,
+            36,
+            0
+          ],
+          "detail": [
+            30,
+            268,
+            0
+          ]
+        }
+      }
+    }
+  ]
+}

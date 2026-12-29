@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Stylized coast with sun, water and cliffs">
+<defs><pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".7" fill="#f7ebce" opacity=".32"/><circle cx="9" cy="8" r=".45" fill="#213a42" opacity=".27"/></pattern></defs>
+<path fill="#eac5a0" d="M0 0h680v420H0z"/><circle cx="489" cy="92" r="53" fill="#f7e6b5"/>
+<path d="M0 178Q160 168 320 190T680 164V420H0Z" fill="#73969a"/><path d="M0 237Q200 211 385 238T680 218V420H0Z" fill="#4c7880"/>
+<g fill="none" stroke="#b7c8b9" opacity=".65" stroke-width="2"><path d="M328 259q75-9 152 4t132-4"/><path d="M377 290q87-9 182 4"/><path d="M425 331q101-8 209-1"/><path d="M199 205q64 8 143 1"/></g>
+<path d="M0 110q73 30 141 74l79 87-27 39 119 110H0Z" fill="#596b51"/><path d="M0 238L86 214l61 81 48 18 117 107H0Z" fill="#b97a58"/>
+<path d="M0 269l83-29 45 65 65 27 111 88H36l-36-45Z" fill="#d6a26b"/>
+<path d="M22 420C75 371 131 354 194 336" stroke="#f5dbad" stroke-width="10" fill="none" stroke-linecap="round"/>
+<g stroke="#263b35" stroke-width="2" fill="none"><path d="M43 277v-26m0 16-9-9m9 13 12-13M78 303v-28m0 17-10-12m10 14 12-17M119 330v-21m0 12-8-9m8 9 9-12"/></g>
+<path d="M0 0h680v420H0z" fill="url(#grain)"/>
+<g fill="none" stroke="#f7e6b5" stroke-width="3" stroke-linecap="round"><path d="M275 91q12-10 24 0 12-10 24 0"/><path d="M337 71q9-7 18 0 9-7 18 0"/></g>
+</svg>

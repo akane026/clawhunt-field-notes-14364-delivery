@@ -1,0 +1,20 @@
+{
+  "browser": "Microsoft Edge 159.0.4402.72",
+  "playwright": "1.60.0",
+  "os": "macOS arm64",
+  "assertions": 83,
+  "status": "pass",
+  "tested_files": {
+    "reference/index.html": "ae331f1b2f98ca8b1c78f2c3c290c5e16d36c16273fb6aaa0f3ae21a6822a6d0",
+    "reference/motion.mjs": "344cf92086eafd4a85f32aa3abb3e2b53c2b27ba9d72db1a11d94244114ad824",
+    "reference/README.md": "bae27f7d804584cf6ab9ebcd6f9b239401e80ec384a2686c28ef138928a91733",
+    "reference/style.css": "c3c3caeefe1ced6287848f4fc4d1762b39e97c54762bd204398ca30e0a90d2a2",
+    "reference/app.mjs": "093e2636b0411a2212fafaa14bcbf88111f5a457c5c43ccf5edfc53f7b116086",
+    "reference/assets/ridge.svg": "3342ba14f3be662ddfee1cd9e274f90086f9a7e4e7bab53c214aebc4bc6209b1",
+    "reference/assets/pines.svg": "4dd6c0f7333aab8d84f2d40a4bd6ff1d1c9932785c29b9a6561ff41bb9e48684",
+    "reference/assets/motion-spec.json": "0cc1c9154a28a9975dd3b819b2ba5dc1d74a56302233d20a9a684a052d0d36fd",
+    "reference/assets/coast.svg": "8677797a2a1836d98eb3495f43cb2c8d4f48e3aa832274029b4b10a472a11280",
+    "tests/browser_test.py": "64a952c9bdb6d36e25f8c4ba961844321fed3a7eacaacfdb99f0a31abd435f48",
+    "inputs/keyframe-expected.json": "34efb63e8826070479d78523713057949d7f8a137f699ff72b1fc0563c7c3a69"
+  }
+}

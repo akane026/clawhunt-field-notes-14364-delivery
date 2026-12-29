@@ -1,0 +1,21 @@
+✔ desktop reference keyframe 0ms (1.530144ms)
+✔ desktop reference keyframe 400ms (0.224681ms)
+✔ desktop reference keyframe 1000ms (0.098986ms)
+✔ mobile reference keyframe 0ms (0.069433ms)
+✔ mobile reference keyframe 400ms (0.340767ms)
+✔ mobile reference keyframe 1000ms (0.160346ms)
+✔ bounded symmetric easing is monotone (0.938623ms)
+✔ open and close proportional duration from scrub (1.784999ms)
+✔ routes close outgoing before changing content (0.199253ms)
+✔ reduced motion reaches same target without time (0.303947ms)
+✔ wrap and rapid target accumulation (0.273413ms)
+✔ detail content only fully visible toward open (0.082541ms)
+✔ actual asset copies and reference frames exist (5.007501ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 170.485121

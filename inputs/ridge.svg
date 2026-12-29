@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Stylized sunset above layered hills">
+<defs><pattern id="grain" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".65" fill="#f8dfc3" opacity=".28"/><circle cx="10" cy="9" r=".5" fill="#412e48" opacity=".3"/></pattern></defs>
+<path fill="#e2a6a0" d="M0 0h680v420H0z"/><circle cx="170" cy="128" r="69" fill="#f8d9a4"/><path d="M0 206 85 161l84 39 92-75 110 63 96-83 139 97 74-47v265H0Z" fill="#96788c"/>
+<path d="M0 245 100 204l85 38 101-60 92 57 102-69 98 49 102-17v218H0Z" fill="#78637e"/>
+<path d="M0 278Q65 222 149 272T348 251Q425 212 524 269T680 241V420H0Z" fill="#605569"/>
+<path d="M0 347q156-58 291-5t389-14v92H0z" fill="#485252"/>
+<path d="M87 420q86-72 213-69t124-39l13 4q-4 37-120 49t-126 55Z" fill="#d9ae83"/>
+<g stroke="#3c4446" stroke-width="2" stroke-linecap="round"><path d="M69 365v21m0-5-9-9m9 5 10-13M532 374v25m0-9-11-13m11 8 10-11M585 370v24m0-9-9-10m9 5 12-12"/></g>
+<path d="M0 0h680v420H0z" fill="url(#grain)"/>
+</svg>

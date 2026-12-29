@@ -1,0 +1,23 @@
+{
+  "title": "FIELD NOTES",
+  "stage": {"desktop": [960,500], "mobile":[360,530]},
+  "breakpoint": 640,
+  "durationMs": 1000,
+  "easing": "smoothstep: u*u*(3-2*u), where u=clamp(t/1000,0,1)",
+  "desktop": {
+    "size": [360,260],
+    "closed":{"back":[290,132,-8],"front":[300,120,-4],"detail":[314,132,4]},
+    "open":{"back":[85,118,-6],"front":[92,112,-2],"detail":[508,112,2]}
+  },
+  "mobile": {
+    "size":[300,220],
+    "closed":{"back":[22,147,-5],"front":[30,140,-3],"detail":[35,149,3]},
+    "open":{"back":[25,43,-3],"front":[30,36,0],"detail":[30,268,0]}
+  },
+  "styles": {"paper":"#f8f3e7","ink":"#25322e","stage":"#e7e2d3","accent":"#b75e3d","border":"#c5bdac"},
+  "routes":[
+    {"id":"saltwater","index":"01","title":"Saltwater light","location":"THE COAST","image":"coast.svg","subtitle":"Walk until the tide turns.","copy":"A narrow path follows the cliffs, past saltgrass and the long blue edge of the sea. Take your time; the horizon can wait.","accent":"#b75e3d","tag":"COAST / 07:15"},
+    {"id":"pines","index":"02","title":"Between the pines","location":"THE FOREST","image":"pines.svg","subtitle":"Follow the trail in soft light.","copy":"Moss, quiet branches and a pale ribbon of trail. The clearing appears just when the forest starts to feel endless.","accent":"#537568","tag":"FOREST / 10:40"},
+    {"id":"ridge","index":"03","title":"Dusk on the ridge","location":"THE HILLS","image":"ridge.svg","subtitle":"Stay for the last warm color.","copy":"Layered hills gather beneath a coral sky. One last bend in the path opens onto a wide, still evening.","accent":"#9b5b69","tag":"RIDGE / 18:20"}
+  ]
+}
