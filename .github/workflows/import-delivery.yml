@@ -1,0 +1,50 @@
+name: Import verified delivery once
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-delivery.yml']
+permissions:
+  contents: write
+jobs:
+  import-original-files:
+    if: github.repository == 'akane026/clawhunt-field-notes-14364-delivery' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and expand exact original archive
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          from zipfile import ZipFile
+          import hashlib, stat, subprocess
+          archive = Path('clawhunt-14364-final.zip')
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == 'dcf171d49b97e82e8e726f6e9a02b09eaa9c1e22f1b53436a120cbc1bb3f315a'
+          allowed = {'.github', '.gitignore', 'README.md', 'MANIFEST.md', 'SOURCE_LICENSE.md', 'brief', 'evidence', 'inputs', 'reference', 'rubric', 'tests'}
+          paths = set()
+          with ZipFile(archive) as z:
+              assert z.testzip() is None and len(z.infolist()) == 51
+              for item in z.infolist():
+                  p = PurePosixPath(item.filename)
+                  assert not p.is_absolute() and '..' not in p.parts and len(p.parts) >= 2
+                  assert p.parts[0] == 'clawhunt-14364' and p.parts[1] in allowed
+                  assert not item.is_dir() and not stat.S_ISLNK(item.external_attr >> 16)
+                  out = Path(*p.parts[1:])
+                  assert str(out) not in paths and '.git' not in out.parts
+                  assert str(out) != '.github/workflows/import-delivery.yml'
+                  paths.add(str(out)); out.parent.mkdir(parents=True, exist_ok=True)
+                  out.write_bytes(z.read(item))
+              assert len(paths) == 51
+              for name in paths:
+                  assert Path(name).read_bytes() == z.read('clawhunt-14364/' + name)
+          archive.unlink()
+          Path('.github/workflows/import-delivery.yml').unlink()
+          subprocess.run(['git','add','-A'], check=True)
+          assert set(subprocess.check_output(['git','ls-files'],text=True).splitlines()) == paths
+          print('Verified 51 original delivery files')
+          PY
+      - name: Commit original files with service identity
+        run: |
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import verified original source and browser evidence'
+          git push origin HEAD:main
